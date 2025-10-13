@@ -1,0 +1,8 @@
+mounts:
+    - source: ./data
+      target: /tmp
+      type: bind
+project:
+    name: filetracking
+webserver:
+    port: "8081"
